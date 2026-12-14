@@ -1977,7 +1977,10 @@ msgctxt "#407"
 msgid "Hardware keyboard layouts"
 msgstr ""
 
-#empty strings from id 408 to 408
+
+msgctxt "#408"
+msgid "Use Android's AudioFlinger Fast Mixer"
+msgstr ""
 
 msgctxt "#409"
 msgid "Defaults"
@@ -22396,7 +22399,11 @@ msgctxt "#36416"
 msgid "Restarts playback of the last played file when woken up."
 msgstr ""
 
-#empty strings from id 36417 to 36417
+#. Description of setting with label #408 "Use Android FAST Mixer"
+#: system/settings/settings.xml
+msgctxt "#36417"
+msgid "Set the Attributes::FLAG_LOW_LATENCY flag when creating an AudioTrack.\nThis will force Android to use the FAST mixer, if available."
+msgstr ""
 
 #. Description of setting with label #295 "Low latency mode"
 #: system/settings/settings.xml

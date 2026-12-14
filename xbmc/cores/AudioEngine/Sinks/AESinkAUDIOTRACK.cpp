@@ -129,11 +129,15 @@ jni::CJNIAudioTrack *CAESinkAUDIOTRACK::CreateAudioTrack(int stream, int sampleR
 {
   jni::CJNIAudioTrack *jniAt = NULL;
 
+  const bool useFastmixer =
+      CServiceBroker::GetSettingsComponent()->GetSettings()->GetBool(CSettings::SETTING_AUDIOOUTPUT_FASTMIXER);
+
   try
   {
     CJNIAudioAttributesBuilder attrBuilder;
     attrBuilder.setUsage(CJNIAudioAttributes::USAGE_MEDIA);
     attrBuilder.setContentType(CJNIAudioAttributes::CONTENT_TYPE_MUSIC);
+    if (useFastmixer) attrBuilder.setFlags(CJNIAudioAttributes::FLAG_LOW_LATENCY);
 
     CJNIAudioFormatBuilder fmtBuilder;
     fmtBuilder.setChannelMask(channelMask);
